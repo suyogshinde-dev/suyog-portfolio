@@ -13,7 +13,7 @@ export default function Experience() {
         <SectionHeader
           badge="Internship Experience"
           title="Industry &amp; Virtual Internships"
-          subtitle="Hands-on internship programs across Android development, data analytics, and data engineering."
+          subtitle="Hands-on internship programs across Python full stack development, mobile engineering, and data analytics."
         />
 
         <div className="max-w-4xl mx-auto">

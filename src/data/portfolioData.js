@@ -19,25 +19,31 @@ export const portfolioData = {
     languages: ["Python", "JavaScript (ES6+)", "Java", "C++", "SQL"],
     frontend: ["React.js", "Tailwind CSS", "HTML5", "CSS3", "Recharts"],
     backend: ["Django", "Django REST Framework", "RESTful APIs", "JWT Authentication"],
-    databases: ["MySQL", "MongoDB"],
+    databases: ["MySQL", "MongoDB", "PostgreSQL"],
     tools: ["Git", "GitHub", "VS Code", "Postman", "Vite"]
   },
 
   internships: [
     {
       id: 1,
+      role: "Python Full Stack Development",
+      organization: "Kiran Academy",
+      duration: "6 months"
+    },
+    {
+      id: 2,
       role: "Android Developer Virtual Internship",
       organization: "EduSkills",
       duration: "10 weeks"
     },
     {
-      id: 2,
+      id: 3,
       role: "Data Analytics Summer Internship",
       organization: "IBM SkillsBuild",
       duration: "2 months"
     },
     {
-      id: 3,
+      id: 4,
       role: "Data Engineering Virtual Internship",
       organization: "EduSkills",
       duration: "10 weeks"
