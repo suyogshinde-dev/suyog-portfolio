@@ -53,6 +53,22 @@ export const portfolioData = {
   projects: [
     {
       id: 1,
+      title: "All-in-One Tools — Free Browser-Based Utility & Calculator Suite",
+      description: "A privacy-first web utility platform bundling 29+ client-side tools—including PDF editors, image compressors/converters, and Indian finance calculators (EMI, GST, Electricity Bill)—that run directly in the browser with zero server uploads and static SEO prerendering.",
+      techStack: ["React.js", "JavaScript", "Tailwind CSS", "Cloudflare Pages", "SEO Prerendering"],
+      highlights: [
+        "Bundled 29+ client-side tools including PDF editors and image compressors/converters",
+        "Built Indian finance calculators (EMI, GST, Electricity Bill) running directly in the browser with zero server uploads",
+        "Configured static SEO prerendering and deployed on Cloudflare Pages"
+      ],
+      liveUrl: "https://all-in-one-tools-5hd.pages.dev/",
+      fileName: "all-in-one-tools.jsx",
+      badge: "Live Web App",
+      icon: "globe",
+      status: "Live"
+    },
+    {
+      id: 2,
       title: "Student Management System",
       description: "A full-stack management platform engineered to streamline student profiles, course registrations, attendance tracking, and academic records with structured database integrity.",
       techStack: ["Python", "Django", "React.js", "REST APIs", "MySQL"],
@@ -62,10 +78,13 @@ export const portfolioData = {
         "Engineered relational database schema in MySQL for optimized query retrieval and data consistency"
       ],
       githubUrl: "https://github.com/suyogshinde-dev/student-management-system",
+      fileName: "student-mgmt-api.py",
+      badge: "Full Stack",
+      icon: "database",
       status: "Production Ready"
     },
     {
-      id: 2,
+      id: 3,
       title: "Expense Tracker & Financial Analytics",
       description: "A comprehensive financial intelligence application that allows users to record personal expenditures, manage budget categories, and inspect analytical visualizations.",
       techStack: ["Python", "Django REST Framework", "React.js", "MySQL", "JWT", "Recharts"],
@@ -75,6 +94,9 @@ export const portfolioData = {
         "Rendered interactive visualization dashboards using React and Recharts with responsive data views"
       ],
       githubUrl: "https://github.com/suyogshinde-dev/expense-tracker-analytics",
+      fileName: "expense-analytics.py",
+      badge: "Full Stack",
+      icon: "chart",
       status: "Production Ready"
     }
   ],
